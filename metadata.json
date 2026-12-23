@@ -1,0 +1,6 @@
+{
+  "name": "GitHub Repo Wiki — DIO",
+  "description": "Wiki de Repositórios do GitHub construída com React, TypeScript e Tailwind CSS para o desafio da DIO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
